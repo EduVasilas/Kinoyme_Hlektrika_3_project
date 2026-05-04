@@ -1,0 +1,500 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "question_text": "In what capacity do you want to apply for the “I MOVE ELECTRIC C” action?",
+      "options": [
+        {
+          "id": 1,
+          "option_text": "As a natural person (individual)",
+          "next_step": 2,
+          "terminate": false,
+          "evidences": [
+            {
+              "id": 1,
+              "required_evidence": "Identification document of the natural person"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "option_text": "As a legal person (business / organization)",
+          "next_step": 6,
+          "terminate": false,
+          "evidences": [
+            {
+              "id": 8,
+              "required_evidence": "Certificate of business commencement only for legal persons"
+            },
+            {
+              "id": 9,
+              "required_evidence": "Certificate of legal representation only for legal persons"
+            },
+            {
+              "id": 10,
+              "required_evidence": "Declaration of cumulation of de minimis aid only for legal persons"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "option_text": "As a Public Law Legal Entity (NPDD)",
+          "terminate": true,
+          "termination_reason": "Public Law Legal Entities (NPDD) are expressly excluded from the “I MOVE ELECTRIC C” action."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "question_text": "Are you over 18 years old, not carrying out business activity, and do you have a Greek Tax Identification Number (AFM)?",
+      "options": [
+        {
+          "id": 1,
+          "option_text": "Yes",
+          "next_step": 3,
+          "terminate": false
+        },
+        {
+          "id": 2,
+          "option_text": "No",
+          "terminate": true,
+          "termination_reason": "Beneficiaries of Category A must be adults over 18 years old, must not carry out business activity, and must have a Tax Identification Number (AFM) when submitting the application."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "question_text": "For which type of electric vehicle do you want to request a subsidy?",
+      "options": [
+        {
+          "id": 1,
+          "option_text": "Pure electric car (category M1)",
+          "next_step": 4,
+          "terminate": false,
+          "evidences": [
+            {
+              "id": 2,
+              "required_evidence": "Proof of vehicle purchase (car)"
+            },
+            {
+              "id": 5,
+              "required_evidence": "Receipt for natural persons for the acquisition of the car"
+            },
+            {
+              "id": 6,
+              "required_evidence": "Proof of payment by bank deposit, loan, or leasing"
+            },
+            {
+              "id": 13,
+              "required_evidence": "Vehicle registration certificate (cars only)"
+            },
+            {
+              "id": 14,
+              "required_evidence": "IBAN bank account for payment of the subsidy amount"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "option_text": "Electric two-wheeler / three-wheeler / quadricycle (category L)",
+          "next_step": 4,
+          "terminate": false,
+          "evidences": [
+            {
+              "id": 2,
+              "required_evidence": "Proof of vehicle purchase (two-wheeler)"
+            },
+            {
+              "id": 5,
+              "required_evidence": "Receipt for natural persons for the acquisition of the two-wheeler"
+            },
+            {
+              "id": 6,
+              "required_evidence": "Proof of payment by bank deposit, loan, or leasing"
+            },
+            {
+              "id": 13,
+              "required_evidence": "Vehicle registration certificate (two-wheelers only)"
+            },
+            {
+              "id": 14,
+              "required_evidence": "IBAN bank account for payment of the subsidy amount"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "option_text": "Electric bicycle",
+          "next_step": 4,
+          "terminate": false,
+          "evidences": [
+            {
+              "id": 2,
+              "required_evidence": "Proof of vehicle purchase (bicycle)"
+            },
+            {
+              "id": 3,
+              "required_evidence": "Buyer declaration for the bicycle"
+            },
+            {
+              "id": 4,
+              "required_evidence": "Seller declaration for the bicycle"
+            },
+            {
+              "id": 5,
+              "required_evidence": "Receipt for natural persons for the acquisition of the bicycle"
+            },
+            {
+              "id": 6,
+              "required_evidence": "Proof of payment by bank deposit, loan, or leasing"
+            },
+            {
+              "id": 14,
+              "required_evidence": "IBAN bank account for payment of the subsidy amount"
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "option_text": "Other type of vehicle",
+          "terminate": true,
+          "termination_reason": "This type of vehicle is not eligible under the “I MOVE ELECTRIC C” action."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "question_text": "Does the total subsidy amount you are entitled to exceed 1,500 euros?",
+      "options": [
+        {
+          "id": 1,
+          "option_text": "Yes, it exceeds €1,500",
+          "next_step": 5,
+          "terminate": false,
+          "evidences": [
+            {
+              "id": 7,
+              "required_evidence": "Tax and social security clearance certificate (only for subsidies over €1,500)"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "option_text": "No, it is up to €1,500",
+          "next_step": 5,
+          "terminate": false
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "question_text": "Do you belong to a special beneficiary category that gives the right to a higher subsidy?",
+      "options": [
+        {
+          "id": 1,
+          "option_text": "Yes, I am a person with a disability",
+          "next_step": 8,
+          "terminate": false,
+          "evidences": [
+            {
+              "id": 11,
+              "required_evidence": "Disability certificate only for natural persons"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "option_text": "Yes, I have three or more children",
+          "next_step": 8,
+          "terminate": false,
+          "evidences": [
+            {
+              "id": 12,
+              "required_evidence": "Certificate for families with three or more children only for natural persons (retrieved automatically)"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "option_text": "No, I do not belong to a special category",
+          "next_step": 8,
+          "terminate": false
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "question_text": "Does the business or legal person have a registered office and/or branch in Greece and is it not under bankruptcy or compulsory administration?",
+      "options": [
+        {
+          "id": 1,
+          "option_text": "Yes, both requirements are met",
+          "next_step": 7,
+          "terminate": false
+        },
+        {
+          "id": 2,
+          "option_text": "No, we do not have a registered office or branch in Greece",
+          "terminate": true,
+          "termination_reason": "A registered office or branch within Greek territory is required in order to participate in the action."
+        },
+        {
+          "id": 3,
+          "option_text": "We are under bankruptcy or compulsory administration",
+          "terminate": true,
+          "termination_reason": "Businesses under bankruptcy or compulsory administration cannot participate in the action."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "question_text": "Does the total requested subsidy amount, together with any other de minimis aid received by the single undertaking, remain within the limit of €300,000 for the previous three years?",
+      "options": [
+        {
+          "id": 1,
+          "option_text": "Yes, it remains within the limit",
+          "next_step": 9,
+          "terminate": false
+        },
+        {
+          "id": 2,
+          "option_text": "No, it exceeds €300,000",
+          "terminate": true,
+          "termination_reason": "The maximum permitted limit for de minimis aid for legal persons is €300,000 per single undertaking for the last three years."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "question_text": "Do you want to declare the scrapping of an old vehicle for an additional subsidy? (optional)",
+      "options": [
+        {
+          "id": 1,
+          "option_text": "Yes, I want to scrap an old vehicle of the corresponding type",
+          "next_step": 11,
+          "terminate": false
+        },
+        {
+          "id": 2,
+          "option_text": "No, I do not want to scrap a vehicle",
+          "next_step": 11,
+          "terminate": false
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "question_text": "For which type of electric vehicle do you want to request a subsidy as a legal person?",
+      "options": [
+        {
+          "id": 1,
+          "option_text": "Pure electric passenger or light commercial vehicle (M1/N1)",
+          "next_step": 10,
+          "terminate": false,
+          "evidences": [
+            {
+              "id": 2,
+              "required_evidence": "Proof of vehicle purchase (car/commercial vehicle)"
+            },
+            {
+              "id": 5,
+              "required_evidence": "Invoice for legal persons for the acquisition of the vehicle"
+            },
+            {
+              "id": 6,
+              "required_evidence": "Proof of payment by bank deposit, loan, or leasing"
+            },
+            {
+              "id": 13,
+              "required_evidence": "Vehicle registration certificate (cars only)"
+            },
+            {
+              "id": 14,
+              "required_evidence": "IBAN bank account for payment of the subsidy amount"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "option_text": "Electric two-wheeler or three-wheeler (category L)",
+          "next_step": 10,
+          "terminate": false,
+          "evidences": [
+            {
+              "id": 2,
+              "required_evidence": "Proof of vehicle purchase (two-wheeler)"
+            },
+            {
+              "id": 5,
+              "required_evidence": "Invoice for legal persons for the acquisition of the two-wheeler"
+            },
+            {
+              "id": 6,
+              "required_evidence": "Proof of payment by bank deposit, loan, or leasing"
+            },
+            {
+              "id": 13,
+              "required_evidence": "Vehicle registration certificate (two-wheelers only)"
+            },
+            {
+              "id": 14,
+              "required_evidence": "IBAN bank account for payment of the subsidy amount"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "option_text": "Electric bicycle",
+          "next_step": 10,
+          "terminate": false,
+          "evidences": [
+            {
+              "id": 2,
+              "required_evidence": "Proof of vehicle purchase (bicycle)"
+            },
+            {
+              "id": 3,
+              "required_evidence": "Buyer declaration for the bicycle"
+            },
+            {
+              "id": 4,
+              "required_evidence": "Seller declaration for the bicycle"
+            },
+            {
+              "id": 5,
+              "required_evidence": "Invoice for legal persons for the acquisition of the bicycle"
+            },
+            {
+              "id": 6,
+              "required_evidence": "Proof of payment by bank deposit, loan, or leasing"
+            },
+            {
+              "id": 14,
+              "required_evidence": "IBAN bank account for payment of the subsidy amount"
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "option_text": "Other type of vehicle",
+          "terminate": true,
+          "termination_reason": "This type of vehicle is not eligible for legal persons under the “I MOVE ELECTRIC C” action."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "question_text": "Does the requested subsidy amount exceed 1,500 euros?",
+      "options": [
+        {
+          "id": 1,
+          "option_text": "Yes, it exceeds €1,500",
+          "next_step": 12,
+          "terminate": false,
+          "evidences": [
+            {
+              "id": 7,
+              "required_evidence": "Tax and social security clearance certificate (only for subsidies over €1,500)"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "option_text": "No, it is up to €1,500",
+          "next_step": 12,
+          "terminate": false
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "question_text": "Do you want to include the purchase and installation of a smart recharging point (charger) for an additional subsidy? (optional)",
+      "options": [
+        {
+          "id": 1,
+          "option_text": "Yes, I want to buy a charger",
+          "terminate": false,
+          "next_step": null,
+          "evidences": [
+            {
+              "id": 15,
+              "required_evidence": "Proof of charger purchase"
+            },
+            {
+              "id": 16,
+              "required_evidence": "Proof of charger payment"
+            },
+            {
+              "id": 17,
+              "required_evidence": "Declaration by the electrician-installer for the charger"
+            },
+            {
+              "id": 18,
+              "required_evidence": "Connection document for the charger installation premises with ADMIE"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "option_text": "No, I do not want to buy a charger",
+          "next_step": null,
+          "terminate": false
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "question_text": "Do you want to declare the scrapping of an old vehicle for an additional subsidy as a legal person? (optional)",
+      "options": [
+        {
+          "id": 1,
+          "option_text": "Yes, I want to scrap an old vehicle of the corresponding type",
+          "next_step": 13,
+          "terminate": false
+        },
+        {
+          "id": 2,
+          "option_text": "No, I do not want to scrap a vehicle",
+          "next_step": 13,
+          "terminate": false
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "question_text": "Do you want to include the purchase and installation of a smart recharging point (charger) for an additional subsidy? (optional)",
+      "options": [
+        {
+          "id": 1,
+          "option_text": "Yes, I want to buy a charger",
+          "next_step": null,
+          "terminate": false,
+          "evidences": [
+            {
+              "id": 15,
+              "required_evidence": "Proof of charger purchase"
+            },
+            {
+              "id": 16,
+              "required_evidence": "Proof of charger payment"
+            },
+            {
+              "id": 17,
+              "required_evidence": "Declaration by the electrician-installer for the charger"
+            },
+            {
+              "id": 18,
+              "required_evidence": "Connection document for the charger installation premises with ADMIE"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "option_text": "No, I do not want to buy a charger",
+          "next_step": null,
+          "terminate": false
+        }
+      ]
+    }
+  ]
+}
